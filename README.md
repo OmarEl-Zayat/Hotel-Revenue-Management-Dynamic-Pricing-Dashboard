@@ -1,5 +1,5 @@
 
-# Hotel Revenue Management & Dynamic Pricing Dashboard
+# 🏨 Hotel Revenue Management & Dynamic Pricing Dashboard
 
 An interactive hotel booking analytics project built with SQL Server and Microsoft Power BI to analyze booking patterns, cancellations, Average Daily Rate (ADR), and hypothetical dynamic pricing scenarios. The project also includes a standalone HTML web application for interactive data exploration, booking entry, and dynamic pricing analysis.
 
